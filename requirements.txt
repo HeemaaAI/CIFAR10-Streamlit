@@ -1,0 +1,14 @@
+CIFAR10-CNN-Project/
+│
+├─ data/              # هيتحمل فيه البيانات لو مش عايزة تستخدم مباشر من PyTorch
+├─ notebooks/         # لو تحبي تعمل EDA أو تجارب
+├─ src/               # كود البايثون الأساسي
+│   ├─ data_loader.py
+│   ├─ model.py
+│   ├─ train.py
+│   ├─ evaluate.py
+│   └─ utils.py
+├─ outputs/           # للتصويرات، الخسارة، Accuracy plots
+├─ requirements.txt
+├─ README.md
+└─ .gitignore
